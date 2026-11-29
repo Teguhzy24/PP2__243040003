@@ -1,4 +1,4 @@
-# Tugas 1 - Dasar GUI Swing dan Layout
+# Tugas 1 - Event Handling, Validasi, dan Navigasi
 
 ## 1. Identitas Tugas
 - Mata Kuliah: Praktikum Pemrograman II
