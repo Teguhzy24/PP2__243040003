@@ -7,14 +7,15 @@ import javax.swing.JTable;
 import javax.swing.SwingUtilities;
 import javax.swing.table.DefaultTableModel;
 
-public class langkah1 {
+public class Langkah1 {
+
     static void tampil() {
         Object[][] data = {
-            {1, "Buku", 100},
-            {2, "Pensil", 20},
-            {3, "Penghapus", 3},
-        };
-        String[] kolom = {"ID", "Nama", "Stok"};
+            {1, "Buku", 100, "Rp.500.00"},
+            {2, "Pensil", 20, "Rp.2500"},
+            {3, "Penghapus", 3, "Rp.1000"},
+            {4, "Meja", 30, "Rp.150.00"},};
+        String[] kolom = {"ID", "Nama", "Stok", "harga"};
 
         DefaultTableModel model = new DefaultTableModel(data, kolom);
         JTable tabel = new JTable(model);
@@ -28,6 +29,6 @@ public class langkah1 {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(langkah1::tampil);   
+        SwingUtilities.invokeLater(Langkah1::tampil);
     }
 }
